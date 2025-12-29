@@ -1,0 +1,5 @@
+{
+  "name": "D2C Inventory Optimizer AI",
+  "description": "A sophisticated AI-powered dashboard for D2C brands to optimize stock levels, predict stockouts, manage overstock, and analyze vendor performance using the Gemini API.",
+  "requestFramePermissions": []
+}
